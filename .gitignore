@@ -1,0 +1,8 @@
+target/
+*.class
+*.dex
+*.pem
+*.crt
+*.p12
+__pycache__/
+.DS_Store
